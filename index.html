@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Finality Protocol: Canine Time Perception</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --doom-bg: #0a0e1a;
+            --hope-bg: #f4f7f9;
+            --accent-blue: #1a5f7a;
+            --emergency-red: #8b0000;
+            --text-dark: #1a1a1a;
+            --text-light: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.6; overflow-x: hidden; color: var(--text-dark); background-color: var(--hope-bg); }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(10, 14, 26, 1)), url('https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&q=80&w=2070') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--text-light);
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.2rem, 7vw, 4rem);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 650px;
+            color: #bdc3c7;
+            margin-bottom: 30px;
+        }
+
+        .cta-btn {
+            background: var(--emergency-red);
+            color: white;
+            padding: 18px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover { transform: scale(1.05); background: #a00000; }
+
+        /* Article Container */
+        .article-container {
+            max-width: 850px;
+            margin: -60px auto 0;
+            background: white;
+            padding: 70px 50px;
+            border-radius: 12px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+            position: relative;
+            z-index: 10;
+        }
+
+        .fade-in { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+        h2, h3 { font-family: 'Playfair Display', serif; color: var(--accent-blue); margin: 40px 0 20px; }
+        p { margin-bottom: 25px; font-size: 1.15rem; color: #333; line-height: 1.8; }
+
+        .commitment-gate {
+            background: #fff5f5;
+            border-left: 5px solid var(--emergency-red);
+            padding: 30px;
+            margin: 50px 0;
+            font-style: italic;
+            border-radius: 0 8px 8px 0;
+        }
+
+        /* Expert Tools Grid */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #eef2f6;
+            padding: 0;
+            border-radius: 12px;
+            text-align: center;
+            overflow: hidden;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+
+        .card-content { padding: 20px; }
+
+        .card h4 { margin-bottom: 10px; font-family: 'Playfair Display', serif; font-size: 1.3rem; }
+        
+        .secure-btn {
+            display: block;
+            background: var(--accent-blue);
+            color: white;
+            padding: 14px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 700;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+        }
+
+        /* Checklist */
+        .checklist {
+            background: var(--accent-blue);
+            color: white;
+            padding: 50px;
+            border-radius: 12px;
+            margin: 50px 0;
+        }
+
+        .checklist h3 { color: white; margin-top: 0; }
+        .checklist ul { list-style: none; }
+        .checklist li { margin-bottom: 20px; display: flex; align-items: flex-start; font-size: 1.1rem; }
+        .checklist li::before { content: "✓"; margin-right: 15px; color: #4fc3f7; font-weight: 900; font-size: 1.3rem; }
+
+        @media (max-width: 600px) {
+            .article-container { padding: 40px 20px; margin-top: 0; border-radius: 0; }
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1 class="fade-in">THEY DON'T KNOW IF YOU'RE COMING BACK... 🥺</h1>
+        <p class="fade-in">The window for neurological recovery is closing. Every minute your dog spends in "Time-Blindness" panic, their trauma becomes a permanent scar. Read this or risk losing their trust forever.</p>
+        <a href="#article" class="cta-btn fade-in">See The Method →</a>
+    </section>
+
+    <main class="article-container" id="article">
+        <article>
+            <h2 class="fade-in">The Biological Prison of the "Forever Now"</h2>
+            <p class="fade-in">While you check your watch and plan your return, your dog is trapped in a terrifying, eternal present. Science confirms a gut-wrenching reality: Dogs lack <strong>episodic memory</strong>. They cannot "remember" that you came back yesterday, nor can they "visualize" your arrival tonight.</p>
+            
+            <p class="fade-in">To them, your departure isn't a temporary absence—it is a <strong>final abandonment</strong>. They aren't "waiting" for you; they are mourning a pack leader who has vanished into the void. This is the physiological origin of their panic.</p>
+
+            <div class="commitment-gate fade-in">
+                <strong>Crucial Checkpoint:</strong> Do you accept that your dog is experiencing genuine psychological trauma, and that "waiting it out" is no longer an option?
+                <br><br>
+                <label><input type="checkbox"> I am ready to act before the damage is permanent.</label>
+            </div>
+
+            <h2 class="fade-in">The "Finality Protocol" Solution</h2>
+            <p class="fade-in">To save your dog, you must replace their fear with a "Safety Anchor." This requires shifting their brain from the amygdala (panic) to the prefrontal cortex (problem-solving) the moment you reach for your keys.</p>
+
+            <div class="checklist fade-in">
+                <h3>THE "LAST CHANCE" CHECKLIST: Stop the Trauma</h3>
+                <ul>
+                    <li><strong>De-Triggering:</strong> Pick up your keys 20 times a day without leaving. Break the association between your tools and their terror.</li>
+                    <li><strong>Scent Flooding:</strong> Leave a garment recently worn against your skin. Science shows human scent lowers cortisol in the canine brain instantly.</li>
+                    <li><strong>The 15-Minute Rule:</strong> No eye contact or touch for 15 minutes before leaving. Your calm is their only hope for stability.</li>
+                </ul>
+            </div>
+
+            <h3 class="fade-in">Expert Stabilization Tools</h3>
+            <div class="tools-grid fade-in">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&q=80&w=800" alt="Dog Pheromones" class="card-img">
+                    <div class="card-content">
+                        <h4>Pheromone Calming Hub</h4>
+                        <p>Clinically mimics the soothing pheromones of a nursing mother dog.</p>
+                        <a href=https://www.amazon.com/Pheromones-Appeasing-Pheromone-Aggression-Tasteless/dp/B0GHKLW8GM/ref=mp_s_a_1_1?crid=1TH5MM1UM5WQT&dib=eyJ2IjoiMSJ9.Bi5SKq7-HWtLrakl4vfV-8SQvPnzIBmHIGM3WSSILtg04QfyjRN6Ku5dHQU68qgCxC86dVcWYHKkeptRsu-H9TJQtjAYa9GDCU_FkirQ5JLhYJ63Gvfl81JIoqSxN1EzuBNYG_M1k-jo-4DqGETjA_TQLQXasnBUZBYgxDl5TY1H4NZO8i9fXTDfT2AwlY_y1yol9ihSbRP0jEiKb00H5Q.xvtZJzbTdG2V0Eydj5DzOkjxF0mWIb97ow8ajEj7C2I&dib_tag=se&keywords=Pheromone+Calming+Hub&qid=1775058095&s=pet-supplies&sprefix=pheromone+calming+hub%2Cpet-supplies%2C470&sr=1-1
+                        class="secure-btn">Secure Your Solution</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1544568100-847a948585b9?auto=format&fit=crop&q=80&w=800" alt="Interactive Dog Toy" class="card-img">
+                    <div class="card-content">
+                        <h4>Cognitive "Seeking" Tool</h4>
+                        <p>Forces the brain out of panic and into a focused "reward" state.</p>
+                        <a href= https://www.amazon.com/PICAPETS-Dog-Puzzle-Feeder-Toy/dp/B0FNNFG876/ref=sxin_24_sbv_search_btf?content-id=amzn1.sym.ebdac7c0-e71d-4c3b-8e2c-059636d9993e%3Aamzn1.sym.ebdac7c0-e71d-4c3b-8e2c-059636d9993e&crid=1DLYK62WN7ZAX&cv_ct_cx=Interactive+%22Seeking%22+Hub+for+dog&keywords=Interactive+%22Seeking%22+Hub+for+dog&pd_rd_i=B0FNNFG876&pd_rd_r=b55717d7-8678-4a6c-8395-f58c413dc60d&pd_rd_w=QeLQa&pd_rd_wg=8YXzh&pf_rd_p=ebdac7c0-e71d-4c3b-8e2c-059636d9993e&pf_rd_r=4X4PENPYK6E9EW1ZE283&qid=1775057722&s=pet-supplies&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=interactive+seeking+hub+for+dog%2Cpet-supplies%2C441&sr=1-1-3bb2315b-f120-40bb-95a3-315d464ca631 class="secure-btn">Check Final Availability</a>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer style="text-align: center; padding: 60px 20px; color: #7f8c8d; font-size: 0.85rem; background: #eee;">
+        &copy; 2026 Canine Psychology Institute | The Finality Protocol <br>
+        <em>For educational purposes only. Always consult your veterinarian.</em>
+    </footer>
+
+    <script>
+        const observerOptions = { threshold: 0.15 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
